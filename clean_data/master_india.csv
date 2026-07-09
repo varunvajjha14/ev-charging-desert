@@ -1,0 +1,35 @@
+state,total_ev_sales,charging_stations,ev_per_charger,risk_zone
+Andaman & Nicobar,200.0,1.0,200.0,Good
+Andhra Pradesh,76591.0,60.0,1276.5,Moderate
+Arunachal Pradesh,40.0,0.0,40.0,Good
+Assam,151494.0,10.0,15149.4,Critical
+Bihar,213418.0,9.0,23713.1,Critical
+Chandigarh,11413.0,2.0,5706.5,Critical
+Chhattisgarh,73697.0,18.0,4094.3,Moderate
+DNH and DD,423.0,0.0,423.0,Good
+Delhi,268121.0,179.0,1497.9,Moderate
+Goa,17292.0,8.0,2161.5,Moderate
+Gujarat,175962.0,78.0,2255.9,Moderate
+Haryana,84998.0,62.0,1370.9,Moderate
+Himachal Pradesh,2821.0,6.0,470.2,Good
+Jammu & Kashmir,16837.0,7.0,2405.3,Moderate
+Jharkhand,47838.0,22.0,2174.5,Moderate
+Karnataka,314975.0,134.0,2350.6,Moderate
+Kerala,133111.0,94.0,1416.1,Moderate
+Ladakh,88.0,0.0,88.0,Good
+Madhya Pradesh,133078.0,20.0,6653.9,Critical
+Maharashtra,400932.0,265.0,1513.0,Moderate
+Manipur,1283.0,0.0,1283.0,Moderate
+Meghalaya,206.0,0.0,206.0,Good
+Mizoram,234.0,0.0,234.0,Good
+Nagaland,52.0,0.0,52.0,Good
+Odisha,86623.0,40.0,2165.6,Moderate
+Puducherry,5131.0,3.0,1710.3,Moderate
+Punjab,49146.0,24.0,2047.8,Moderate
+Rajasthan,228386.0,68.0,3358.6,Moderate
+Sikkim,4.0,2.0,2.0,Good
+Tamil Nadu,205057.0,183.0,1120.5,Moderate
+Tripura,18337.0,1.0,18337.0,Critical
+Uttar Pradesh,731869.0,87.0,8412.3,Critical
+Uttarakhand,57604.0,26.0,2215.5,Moderate
+West Bengal,77938.0,56.0,1391.8,Moderate

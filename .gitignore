@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.xlsx
+raw_data/
+ev_analysis.db

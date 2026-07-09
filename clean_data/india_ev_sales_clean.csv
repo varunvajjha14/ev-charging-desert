@@ -1,0 +1,928 @@
+year,state,vehicle_category,ev_sales
+2014.0,Andhra Pradesh,2-Wheelers,7.0
+2014.0,Andhra Pradesh,4-Wheelers,5.0
+2014.0,Bihar,2-Wheelers,6.0
+2014.0,Bihar,3-Wheelers,1.0
+2014.0,Bihar,4-Wheelers,2.0
+2014.0,Chhattisgarh,2-Wheelers,118.0
+2014.0,Chhattisgarh,4-Wheelers,2.0
+2014.0,Delhi,2-Wheelers,23.0
+2014.0,Delhi,4-Wheelers,24.0
+2014.0,Goa,2-Wheelers,8.0
+2014.0,Goa,4-Wheelers,1.0
+2014.0,Gujarat,2-Wheelers,36.0
+2014.0,Gujarat,3-Wheelers,1.0
+2014.0,Gujarat,4-Wheelers,2.0
+2014.0,Haryana,2-Wheelers,2.0
+2014.0,Haryana,4-Wheelers,3.0
+2014.0,Himachal Pradesh,4-Wheelers,1.0
+2014.0,Jammu & Kashmir,4-Wheelers,3.0
+2014.0,Jharkhand,2-Wheelers,2.0
+2014.0,Jharkhand,3-Wheelers,1.0
+2014.0,Jharkhand,4-Wheelers,1.0
+2014.0,Karnataka,2-Wheelers,220.0
+2014.0,Karnataka,3-Wheelers,4.0
+2014.0,Karnataka,4-Wheelers,369.0
+2014.0,Karnataka,Bus,1.0
+2014.0,Kerala,2-Wheelers,18.0
+2014.0,Kerala,3-Wheelers,1.0
+2014.0,Kerala,4-Wheelers,6.0
+2014.0,Kerala,Bus,1.0
+2014.0,Madhya Pradesh,2-Wheelers,40.0
+2014.0,Madhya Pradesh,4-Wheelers,1.0
+2014.0,Maharashtra,2-Wheelers,851.0
+2014.0,Maharashtra,4-Wheelers,48.0
+2014.0,Maharashtra,Bus,1.0
+2014.0,Meghalaya,4-Wheelers,1.0
+2014.0,Odisha,2-Wheelers,45.0
+2014.0,Odisha,3-Wheelers,2.0
+2014.0,Odisha,4-Wheelers,2.0
+2014.0,Puducherry,2-Wheelers,3.0
+2014.0,Punjab,2-Wheelers,27.0
+2014.0,Punjab,4-Wheelers,2.0
+2014.0,Rajasthan,2-Wheelers,80.0
+2014.0,Rajasthan,3-Wheelers,1.0
+2014.0,Rajasthan,4-Wheelers,3.0
+2014.0,Sikkim,4-Wheelers,1.0
+2014.0,Tamil Nadu,2-Wheelers,51.0
+2014.0,Tamil Nadu,3-Wheelers,1.0
+2014.0,Tamil Nadu,4-Wheelers,19.0
+2014.0,Uttar Pradesh,2-Wheelers,133.0
+2014.0,Uttarakhand,2-Wheelers,9.0
+2014.0,West Bengal,4-Wheelers,2.0
+2015.0,Andhra Pradesh,2-Wheelers,8.0
+2015.0,Assam,2-Wheelers,3.0
+2015.0,Assam,4-Wheelers,1.0
+2015.0,Bihar,2-Wheelers,1.0
+2015.0,Bihar,3-Wheelers,64.0
+2015.0,Bihar,4-Wheelers,3.0
+2015.0,Chandigarh,4-Wheelers,2.0
+2015.0,Chhattisgarh,2-Wheelers,80.0
+2015.0,Chhattisgarh,4-Wheelers,2.0
+2015.0,Chhattisgarh,Bus,2.0
+2015.0,DNH and DD,4-Wheelers,1.0
+2015.0,Delhi,2-Wheelers,21.0
+2015.0,Delhi,3-Wheelers,3488.0
+2015.0,Delhi,4-Wheelers,53.0
+2015.0,Goa,2-Wheelers,4.0
+2015.0,Gujarat,2-Wheelers,44.0
+2015.0,Gujarat,3-Wheelers,5.0
+2015.0,Gujarat,4-Wheelers,2.0
+2015.0,Haryana,2-Wheelers,8.0
+2015.0,Haryana,3-Wheelers,38.0
+2015.0,Haryana,4-Wheelers,2.0
+2015.0,Himachal Pradesh,2-Wheelers,3.0
+2015.0,Himachal Pradesh,Bus,1.0
+2015.0,Jammu & Kashmir,2-Wheelers,3.0
+2015.0,Jammu & Kashmir,4-Wheelers,1.0
+2015.0,Jharkhand,2-Wheelers,3.0
+2015.0,Jharkhand,3-Wheelers,191.0
+2015.0,Karnataka,2-Wheelers,100.0
+2015.0,Karnataka,3-Wheelers,40.0
+2015.0,Karnataka,4-Wheelers,515.0
+2015.0,Kerala,2-Wheelers,13.0
+2015.0,Kerala,3-Wheelers,1.0
+2015.0,Kerala,4-Wheelers,12.0
+2015.0,Madhya Pradesh,2-Wheelers,40.0
+2015.0,Madhya Pradesh,3-Wheelers,43.0
+2015.0,Madhya Pradesh,4-Wheelers,1.0
+2015.0,Maharashtra,2-Wheelers,904.0
+2015.0,Maharashtra,3-Wheelers,1.0
+2015.0,Maharashtra,4-Wheelers,108.0
+2015.0,Nagaland,4-Wheelers,1.0
+2015.0,Odisha,2-Wheelers,33.0
+2015.0,Odisha,3-Wheelers,7.0
+2015.0,Odisha,4-Wheelers,4.0
+2015.0,Puducherry,2-Wheelers,10.0
+2015.0,Puducherry,4-Wheelers,1.0
+2015.0,Punjab,2-Wheelers,9.0
+2015.0,Punjab,3-Wheelers,2.0
+2015.0,Punjab,4-Wheelers,4.0
+2015.0,Rajasthan,2-Wheelers,46.0
+2015.0,Rajasthan,3-Wheelers,625.0
+2015.0,Rajasthan,4-Wheelers,3.0
+2015.0,Rajasthan,Bus,1.0
+2015.0,Sikkim,4-Wheelers,2.0
+2015.0,Tamil Nadu,2-Wheelers,14.0
+2015.0,Tamil Nadu,4-Wheelers,25.0
+2015.0,Uttar Pradesh,2-Wheelers,87.0
+2015.0,Uttar Pradesh,3-Wheelers,924.0
+2015.0,Uttar Pradesh,4-Wheelers,1.0
+2015.0,Uttarakhand,2-Wheelers,13.0
+2015.0,Uttarakhand,3-Wheelers,1.0
+2015.0,West Bengal,3-Wheelers,10.0
+2015.0,West Bengal,4-Wheelers,17.0
+2016.0,Andhra Pradesh,2-Wheelers,13.0
+2016.0,Andhra Pradesh,4-Wheelers,6.0
+2016.0,Andhra Pradesh,Bus,1.0
+2016.0,Arunachal Pradesh,2-Wheelers,1.0
+2016.0,Assam,2-Wheelers,5.0
+2016.0,Assam,3-Wheelers,1.0
+2016.0,Bihar,2-Wheelers,1.0
+2016.0,Bihar,3-Wheelers,1097.0
+2016.0,Bihar,4-Wheelers,1.0
+2016.0,Chandigarh,2-Wheelers,1.0
+2016.0,Chhattisgarh,2-Wheelers,68.0
+2016.0,Chhattisgarh,3-Wheelers,11.0
+2016.0,Chhattisgarh,4-Wheelers,2.0
+2016.0,Delhi,2-Wheelers,18.0
+2016.0,Delhi,3-Wheelers,21584.0
+2016.0,Delhi,4-Wheelers,72.0
+2016.0,Goa,2-Wheelers,27.0
+2016.0,Goa,3-Wheelers,1.0
+2016.0,Goa,4-Wheelers,6.0
+2016.0,Gujarat,2-Wheelers,49.0
+2016.0,Gujarat,3-Wheelers,30.0
+2016.0,Gujarat,4-Wheelers,7.0
+2016.0,Gujarat,Bus,1.0
+2016.0,Haryana,2-Wheelers,85.0
+2016.0,Haryana,3-Wheelers,1268.0
+2016.0,Haryana,4-Wheelers,8.0
+2016.0,Himachal Pradesh,2-Wheelers,4.0
+2016.0,Jharkhand,2-Wheelers,30.0
+2016.0,Jharkhand,3-Wheelers,674.0
+2016.0,Karnataka,2-Wheelers,67.0
+2016.0,Karnataka,3-Wheelers,74.0
+2016.0,Karnataka,4-Wheelers,430.0
+2016.0,Kerala,2-Wheelers,8.0
+2016.0,Kerala,4-Wheelers,11.0
+2016.0,Madhya Pradesh,2-Wheelers,44.0
+2016.0,Madhya Pradesh,3-Wheelers,791.0
+2016.0,Madhya Pradesh,4-Wheelers,1.0
+2016.0,Maharashtra,2-Wheelers,834.0
+2016.0,Maharashtra,3-Wheelers,2.0
+2016.0,Maharashtra,4-Wheelers,109.0
+2016.0,Maharashtra,Bus,3.0
+2016.0,Manipur,3-Wheelers,1.0
+2016.0,Manipur,4-Wheelers,1.0
+2016.0,Meghalaya,4-Wheelers,1.0
+2016.0,Mizoram,2-Wheelers,1.0
+2016.0,Odisha,2-Wheelers,23.0
+2016.0,Odisha,3-Wheelers,2.0
+2016.0,Puducherry,2-Wheelers,5.0
+2016.0,Puducherry,3-Wheelers,2.0
+2016.0,Punjab,2-Wheelers,11.0
+2016.0,Punjab,3-Wheelers,24.0
+2016.0,Punjab,4-Wheelers,1.0
+2016.0,Rajasthan,2-Wheelers,55.0
+2016.0,Rajasthan,3-Wheelers,3930.0
+2016.0,Rajasthan,4-Wheelers,2.0
+2016.0,Sikkim,2-Wheelers,1.0
+2016.0,Tamil Nadu,2-Wheelers,10.0
+2016.0,Tamil Nadu,3-Wheelers,2.0
+2016.0,Tamil Nadu,4-Wheelers,19.0
+2016.0,Uttar Pradesh,2-Wheelers,66.0
+2016.0,Uttar Pradesh,3-Wheelers,15242.0
+2016.0,Uttarakhand,2-Wheelers,33.0
+2016.0,Uttarakhand,3-Wheelers,1125.0
+2016.0,West Bengal,3-Wheelers,1491.0
+2016.0,West Bengal,4-Wheelers,15.0
+2017.0,Assam,2-Wheelers,5.0
+2017.0,Assam,3-Wheelers,3337.0
+2017.0,Assam,4-Wheelers,130.0
+2017.0,Bihar,2-Wheelers,14.0
+2017.0,Bihar,3-Wheelers,3576.0
+2017.0,Chandigarh,2-Wheelers,1.0
+2017.0,Chandigarh,3-Wheelers,9.0
+2017.0,Chandigarh,4-Wheelers,13.0
+2017.0,Chhattisgarh,2-Wheelers,54.0
+2017.0,Chhattisgarh,3-Wheelers,194.0
+2017.0,Chhattisgarh,4-Wheelers,5.0
+2017.0,DNH and DD,2-Wheelers,1.0
+2017.0,Delhi,2-Wheelers,69.0
+2017.0,Delhi,3-Wheelers,17825.0
+2017.0,Delhi,4-Wheelers,137.0
+2017.0,Goa,2-Wheelers,22.0
+2017.0,Goa,3-Wheelers,3.0
+2017.0,Goa,4-Wheelers,13.0
+2017.0,Goa,Bus,1.0
+2017.0,Gujarat,2-Wheelers,21.0
+2017.0,Gujarat,3-Wheelers,101.0
+2017.0,Gujarat,4-Wheelers,10.0
+2017.0,Haryana,2-Wheelers,233.0
+2017.0,Haryana,3-Wheelers,2236.0
+2017.0,Haryana,4-Wheelers,10.0
+2017.0,Himachal Pradesh,Bus,3.0
+2017.0,Jharkhand,2-Wheelers,25.0
+2017.0,Jharkhand,3-Wheelers,1327.0
+2017.0,Karnataka,2-Wheelers,62.0
+2017.0,Karnataka,3-Wheelers,178.0
+2017.0,Karnataka,4-Wheelers,462.0
+2017.0,Kerala,2-Wheelers,4.0
+2017.0,Kerala,3-Wheelers,13.0
+2017.0,Kerala,4-Wheelers,58.0
+2017.0,Madhya Pradesh,2-Wheelers,92.0
+2017.0,Madhya Pradesh,3-Wheelers,1300.0
+2017.0,Madhya Pradesh,4-Wheelers,11.0
+2017.0,Maharashtra,2-Wheelers,351.0
+2017.0,Maharashtra,3-Wheelers,394.0
+2017.0,Maharashtra,4-Wheelers,183.0
+2017.0,Maharashtra,Bus,13.0
+2017.0,Manipur,2-Wheelers,4.0
+2017.0,Manipur,3-Wheelers,1.0
+2017.0,Odisha,2-Wheelers,88.0
+2017.0,Odisha,3-Wheelers,107.0
+2017.0,Odisha,4-Wheelers,7.0
+2017.0,Puducherry,2-Wheelers,3.0
+2017.0,Puducherry,3-Wheelers,1.0
+2017.0,Puducherry,4-Wheelers,3.0
+2017.0,Punjab,2-Wheelers,41.0
+2017.0,Punjab,3-Wheelers,93.0
+2017.0,Punjab,4-Wheelers,4.0
+2017.0,Rajasthan,2-Wheelers,72.0
+2017.0,Rajasthan,3-Wheelers,3863.0
+2017.0,Rajasthan,4-Wheelers,8.0
+2017.0,Tamil Nadu,2-Wheelers,31.0
+2017.0,Tamil Nadu,3-Wheelers,1.0
+2017.0,Tamil Nadu,4-Wheelers,31.0
+2017.0,Tripura,4-Wheelers,2.0
+2017.0,Uttar Pradesh,2-Wheelers,306.0
+2017.0,Uttar Pradesh,3-Wheelers,40342.0
+2017.0,Uttar Pradesh,4-Wheelers,1.0
+2017.0,Uttarakhand,2-Wheelers,29.0
+2017.0,Uttarakhand,3-Wheelers,4195.0
+2017.0,West Bengal,3-Wheelers,4434.0
+2017.0,West Bengal,4-Wheelers,20.0
+2018.0,Andaman & Nicobar,4-Wheelers,20.0
+2018.0,Andhra Pradesh,2-Wheelers,1064.0
+2018.0,Andhra Pradesh,3-Wheelers,37.0
+2018.0,Andhra Pradesh,4-Wheelers,61.0
+2018.0,Andhra Pradesh,Bus,2.0
+2018.0,Arunachal Pradesh,2-Wheelers,1.0
+2018.0,Assam,2-Wheelers,69.0
+2018.0,Assam,3-Wheelers,7333.0
+2018.0,Bihar,2-Wheelers,591.0
+2018.0,Bihar,3-Wheelers,7875.0
+2018.0,Bihar,4-Wheelers,1.0
+2018.0,Chandigarh,2-Wheelers,41.0
+2018.0,Chandigarh,3-Wheelers,168.0
+2018.0,Chandigarh,4-Wheelers,4.0
+2018.0,Chhattisgarh,2-Wheelers,501.0
+2018.0,Chhattisgarh,3-Wheelers,654.0
+2018.0,Chhattisgarh,4-Wheelers,7.0
+2018.0,DNH and DD,2-Wheelers,1.0
+2018.0,DNH and DD,3-Wheelers,17.0
+2018.0,Delhi,2-Wheelers,254.0
+2018.0,Delhi,3-Wheelers,20287.0
+2018.0,Delhi,4-Wheelers,417.0
+2018.0,Goa,2-Wheelers,4.0
+2018.0,Goa,4-Wheelers,18.0
+2018.0,Gujarat,2-Wheelers,299.0
+2018.0,Gujarat,3-Wheelers,173.0
+2018.0,Gujarat,4-Wheelers,7.0
+2018.0,Haryana,2-Wheelers,1429.0
+2018.0,Haryana,3-Wheelers,3076.0
+2018.0,Haryana,4-Wheelers,29.0
+2018.0,Haryana,Bus,2.0
+2018.0,Himachal Pradesh,2-Wheelers,1.0
+2018.0,Himachal Pradesh,4-Wheelers,1.0
+2018.0,Himachal Pradesh,Bus,29.0
+2018.0,Jammu & Kashmir,2-Wheelers,90.0
+2018.0,Jharkhand,2-Wheelers,336.0
+2018.0,Jharkhand,3-Wheelers,1600.0
+2018.0,Jharkhand,4-Wheelers,20.0
+2018.0,Karnataka,2-Wheelers,1393.0
+2018.0,Karnataka,3-Wheelers,222.0
+2018.0,Karnataka,4-Wheelers,629.0
+2018.0,Kerala,2-Wheelers,161.0
+2018.0,Kerala,3-Wheelers,38.0
+2018.0,Kerala,4-Wheelers,59.0
+2018.0,Kerala,Bus,5.0
+2018.0,Madhya Pradesh,2-Wheelers,570.0
+2018.0,Madhya Pradesh,3-Wheelers,2143.0
+2018.0,Madhya Pradesh,4-Wheelers,22.0
+2018.0,Maharashtra,2-Wheelers,3133.0
+2018.0,Maharashtra,3-Wheelers,1299.0
+2018.0,Maharashtra,4-Wheelers,192.0
+2018.0,Maharashtra,Bus,5.0
+2018.0,Manipur,2-Wheelers,1.0
+2018.0,Manipur,3-Wheelers,37.0
+2018.0,Meghalaya,2-Wheelers,2.0
+2018.0,Odisha,2-Wheelers,917.0
+2018.0,Odisha,3-Wheelers,345.0
+2018.0,Odisha,4-Wheelers,5.0
+2018.0,Puducherry,2-Wheelers,83.0
+2018.0,Puducherry,3-Wheelers,2.0
+2018.0,Puducherry,4-Wheelers,2.0
+2018.0,Punjab,2-Wheelers,289.0
+2018.0,Punjab,3-Wheelers,68.0
+2018.0,Punjab,4-Wheelers,4.0
+2018.0,Rajasthan,2-Wheelers,1502.0
+2018.0,Rajasthan,3-Wheelers,3151.0
+2018.0,Rajasthan,4-Wheelers,15.0
+2018.0,Tamil Nadu,2-Wheelers,1263.0
+2018.0,Tamil Nadu,3-Wheelers,1.0
+2018.0,Tamil Nadu,4-Wheelers,43.0
+2018.0,Tripura,2-Wheelers,31.0
+2018.0,Tripura,3-Wheelers,1.0
+2018.0,Uttar Pradesh,2-Wheelers,2763.0
+2018.0,Uttar Pradesh,3-Wheelers,50422.0
+2018.0,Uttar Pradesh,4-Wheelers,12.0
+2018.0,Uttar Pradesh,Bus,1.0
+2018.0,Uttarakhand,2-Wheelers,255.0
+2018.0,Uttarakhand,3-Wheelers,4814.0
+2018.0,Uttarakhand,4-Wheelers,1.0
+2018.0,West Bengal,2-Wheelers,15.0
+2018.0,West Bengal,3-Wheelers,6688.0
+2018.0,West Bengal,4-Wheelers,19.0
+2018.0,West Bengal,Bus,5.0
+2019.0,Andaman & Nicobar,4-Wheelers,2.0
+2019.0,Andhra Pradesh,2-Wheelers,1360.0
+2019.0,Andhra Pradesh,3-Wheelers,505.0
+2019.0,Andhra Pradesh,4-Wheelers,255.0
+2019.0,Andhra Pradesh,Bus,1.0
+2019.0,Arunachal Pradesh,2-Wheelers,1.0
+2019.0,Assam,2-Wheelers,98.0
+2019.0,Assam,3-Wheelers,10753.0
+2019.0,Assam,4-Wheelers,1.0
+2019.0,Assam,Bus,15.0
+2019.0,Bihar,2-Wheelers,714.0
+2019.0,Bihar,3-Wheelers,11653.0
+2019.0,Bihar,4-Wheelers,11.0
+2019.0,Chandigarh,2-Wheelers,20.0
+2019.0,Chandigarh,3-Wheelers,479.0
+2019.0,Chandigarh,4-Wheelers,7.0
+2019.0,Chhattisgarh,2-Wheelers,913.0
+2019.0,Chhattisgarh,3-Wheelers,1824.0
+2019.0,Chhattisgarh,4-Wheelers,7.0
+2019.0,DNH and DD,2-Wheelers,7.0
+2019.0,DNH and DD,3-Wheelers,12.0
+2019.0,Delhi,2-Wheelers,1060.0
+2019.0,Delhi,3-Wheelers,21707.0
+2019.0,Delhi,4-Wheelers,452.0
+2019.0,Delhi,Bus,2.0
+2019.0,Goa,2-Wheelers,32.0
+2019.0,Goa,3-Wheelers,7.0
+2019.0,Goa,4-Wheelers,2.0
+2019.0,Gujarat,2-Wheelers,504.0
+2019.0,Gujarat,3-Wheelers,356.0
+2019.0,Gujarat,4-Wheelers,24.0
+2019.0,Gujarat,Bus,49.0
+2019.0,Haryana,2-Wheelers,1162.0
+2019.0,Haryana,3-Wheelers,3902.0
+2019.0,Haryana,4-Wheelers,23.0
+2019.0,Haryana,Bus,2.0
+2019.0,Himachal Pradesh,2-Wheelers,1.0
+2019.0,Himachal Pradesh,4-Wheelers,2.0
+2019.0,Himachal Pradesh,Bus,50.0
+2019.0,Jammu & Kashmir,2-Wheelers,36.0
+2019.0,Jammu & Kashmir,Bus,40.0
+2019.0,Jharkhand,2-Wheelers,235.0
+2019.0,Jharkhand,3-Wheelers,1645.0
+2019.0,Jharkhand,4-Wheelers,45.0
+2019.0,Karnataka,2-Wheelers,5565.0
+2019.0,Karnataka,3-Wheelers,164.0
+2019.0,Karnataka,4-Wheelers,401.0
+2019.0,Kerala,2-Wheelers,263.0
+2019.0,Kerala,3-Wheelers,142.0
+2019.0,Kerala,4-Wheelers,32.0
+2019.0,Kerala,Bus,5.0
+2019.0,Madhya Pradesh,2-Wheelers,1276.0
+2019.0,Madhya Pradesh,3-Wheelers,2342.0
+2019.0,Madhya Pradesh,4-Wheelers,19.0
+2019.0,Madhya Pradesh,Bus,40.0
+2019.0,Maharashtra,2-Wheelers,5727.0
+2019.0,Maharashtra,3-Wheelers,1134.0
+2019.0,Maharashtra,4-Wheelers,270.0
+2019.0,Maharashtra,Bus,183.0
+2019.0,Manipur,2-Wheelers,47.0
+2019.0,Manipur,3-Wheelers,204.0
+2019.0,Meghalaya,2-Wheelers,10.0
+2019.0,Meghalaya,3-Wheelers,3.0
+2019.0,Mizoram,2-Wheelers,1.0
+2019.0,Nagaland,2-Wheelers,29.0
+2019.0,Odisha,2-Wheelers,834.0
+2019.0,Odisha,3-Wheelers,323.0
+2019.0,Odisha,4-Wheelers,1.0
+2019.0,Puducherry,2-Wheelers,79.0
+2019.0,Puducherry,3-Wheelers,1.0
+2019.0,Punjab,2-Wheelers,501.0
+2019.0,Punjab,3-Wheelers,456.0
+2019.0,Punjab,4-Wheelers,3.0
+2019.0,Rajasthan,2-Wheelers,2007.0
+2019.0,Rajasthan,3-Wheelers,4609.0
+2019.0,Rajasthan,4-Wheelers,9.0
+2019.0,Tamil Nadu,2-Wheelers,3389.0
+2019.0,Tamil Nadu,4-Wheelers,52.0
+2019.0,Tripura,2-Wheelers,20.0
+2019.0,Tripura,3-Wheelers,1435.0
+2019.0,Tripura,4-Wheelers,4.0
+2019.0,Uttar Pradesh,2-Wheelers,3712.0
+2019.0,Uttar Pradesh,3-Wheelers,52007.0
+2019.0,Uttar Pradesh,4-Wheelers,30.0
+2019.0,Uttar Pradesh,Bus,40.0
+2019.0,Uttarakhand,2-Wheelers,492.0
+2019.0,Uttarakhand,3-Wheelers,5324.0
+2019.0,Uttarakhand,4-Wheelers,2.0
+2019.0,Uttarakhand,Bus,1.0
+2019.0,West Bengal,2-Wheelers,262.0
+2019.0,West Bengal,3-Wheelers,13181.0
+2019.0,West Bengal,4-Wheelers,12.0
+2019.0,West Bengal,Bus,78.0
+2020.0,Andaman & Nicobar,2-Wheelers,1.0
+2020.0,Andaman & Nicobar,4-Wheelers,34.0
+2020.0,Andhra Pradesh,2-Wheelers,913.0
+2020.0,Andhra Pradesh,3-Wheelers,648.0
+2020.0,Andhra Pradesh,4-Wheelers,57.0
+2020.0,Arunachal Pradesh,2-Wheelers,1.0
+2020.0,Arunachal Pradesh,4-Wheelers,4.0
+2020.0,Assam,2-Wheelers,40.0
+2020.0,Assam,3-Wheelers,8310.0
+2020.0,Assam,4-Wheelers,7.0
+2020.0,Bihar,2-Wheelers,384.0
+2020.0,Bihar,3-Wheelers,12041.0
+2020.0,Bihar,4-Wheelers,22.0
+2020.0,Chandigarh,2-Wheelers,12.0
+2020.0,Chandigarh,3-Wheelers,322.0
+2020.0,Chandigarh,4-Wheelers,35.0
+2020.0,Chhattisgarh,2-Wheelers,608.0
+2020.0,Chhattisgarh,3-Wheelers,872.0
+2020.0,Chhattisgarh,4-Wheelers,7.0
+2020.0,DNH and DD,2-Wheelers,10.0
+2020.0,DNH and DD,3-Wheelers,7.0
+2020.0,DNH and DD,4-Wheelers,2.0
+2020.0,DNH and DD,Bus,4.0
+2020.0,Delhi,2-Wheelers,1164.0
+2020.0,Delhi,3-Wheelers,10328.0
+2020.0,Delhi,4-Wheelers,886.0
+2020.0,Goa,2-Wheelers,55.0
+2020.0,Goa,3-Wheelers,2.0
+2020.0,Goa,4-Wheelers,22.0
+2020.0,Gujarat,2-Wheelers,529.0
+2020.0,Gujarat,3-Wheelers,338.0
+2020.0,Gujarat,4-Wheelers,227.0
+2020.0,Gujarat,Bus,8.0
+2020.0,Haryana,2-Wheelers,274.0
+2020.0,Haryana,3-Wheelers,2608.0
+2020.0,Haryana,4-Wheelers,97.0
+2020.0,Haryana,Bus,2.0
+2020.0,Himachal Pradesh,2-Wheelers,22.0
+2020.0,Himachal Pradesh,3-Wheelers,155.0
+2020.0,Himachal Pradesh,4-Wheelers,3.0
+2020.0,Jammu & Kashmir,2-Wheelers,74.0
+2020.0,Jharkhand,2-Wheelers,293.0
+2020.0,Jharkhand,3-Wheelers,1184.0
+2020.0,Jharkhand,4-Wheelers,37.0
+2020.0,Karnataka,2-Wheelers,8681.0
+2020.0,Karnataka,3-Wheelers,304.0
+2020.0,Karnataka,4-Wheelers,727.0
+2020.0,Kerala,2-Wheelers,350.0
+2020.0,Kerala,3-Wheelers,641.0
+2020.0,Kerala,4-Wheelers,394.0
+2020.0,Madhya Pradesh,2-Wheelers,928.0
+2020.0,Madhya Pradesh,3-Wheelers,2402.0
+2020.0,Madhya Pradesh,4-Wheelers,28.0
+2020.0,Maharashtra,2-Wheelers,5065.0
+2020.0,Maharashtra,3-Wheelers,1057.0
+2020.0,Maharashtra,4-Wheelers,936.0
+2020.0,Maharashtra,Bus,74.0
+2020.0,Manipur,2-Wheelers,7.0
+2020.0,Manipur,3-Wheelers,97.0
+2020.0,Meghalaya,2-Wheelers,3.0
+2020.0,Mizoram,2-Wheelers,1.0
+2020.0,Nagaland,2-Wheelers,11.0
+2020.0,Odisha,2-Wheelers,610.0
+2020.0,Odisha,3-Wheelers,273.0
+2020.0,Odisha,4-Wheelers,21.0
+2020.0,Puducherry,2-Wheelers,86.0
+2020.0,Puducherry,3-Wheelers,2.0
+2020.0,Punjab,2-Wheelers,128.0
+2020.0,Punjab,3-Wheelers,692.0
+2020.0,Punjab,4-Wheelers,10.0
+2020.0,Rajasthan,2-Wheelers,1968.0
+2020.0,Rajasthan,3-Wheelers,3521.0
+2020.0,Rajasthan,4-Wheelers,114.0
+2020.0,Tamil Nadu,2-Wheelers,5415.0
+2020.0,Tamil Nadu,3-Wheelers,2.0
+2020.0,Tamil Nadu,4-Wheelers,281.0
+2020.0,Tripura,2-Wheelers,7.0
+2020.0,Tripura,3-Wheelers,3414.0
+2020.0,Uttar Pradesh,2-Wheelers,1195.0
+2020.0,Uttar Pradesh,3-Wheelers,29930.0
+2020.0,Uttar Pradesh,4-Wheelers,134.0
+2020.0,Uttarakhand,2-Wheelers,178.0
+2020.0,Uttarakhand,3-Wheelers,2205.0
+2020.0,Uttarakhand,4-Wheelers,15.0
+2020.0,West Bengal,2-Wheelers,97.0
+2020.0,West Bengal,3-Wheelers,9881.0
+2020.0,West Bengal,4-Wheelers,101.0
+2021.0,Andaman & Nicobar,3-Wheelers,30.0
+2021.0,Andaman & Nicobar,4-Wheelers,22.0
+2021.0,Andaman & Nicobar,Bus,40.0
+2021.0,Andhra Pradesh,2-Wheelers,7784.0
+2021.0,Andhra Pradesh,3-Wheelers,1231.0
+2021.0,Andhra Pradesh,4-Wheelers,387.0
+2021.0,Arunachal Pradesh,2-Wheelers,2.0
+2021.0,Assam,2-Wheelers,378.0
+2021.0,Assam,3-Wheelers,15247.0
+2021.0,Assam,4-Wheelers,7.0
+2021.0,Bihar,2-Wheelers,2788.0
+2021.0,Bihar,3-Wheelers,20206.0
+2021.0,Bihar,4-Wheelers,61.0
+2021.0,Bihar,Bus,26.0
+2021.0,Chandigarh,2-Wheelers,197.0
+2021.0,Chandigarh,3-Wheelers,386.0
+2021.0,Chandigarh,4-Wheelers,111.0
+2021.0,Chandigarh,Bus,40.0
+2021.0,Chhattisgarh,2-Wheelers,2630.0
+2021.0,Chhattisgarh,3-Wheelers,1514.0
+2021.0,Chhattisgarh,4-Wheelers,70.0
+2021.0,DNH and DD,2-Wheelers,20.0
+2021.0,DNH and DD,4-Wheelers,3.0
+2021.0,DNH and DD,Bus,6.0
+2021.0,Delhi,2-Wheelers,7558.0
+2021.0,Delhi,3-Wheelers,16248.0
+2021.0,Delhi,4-Wheelers,1959.0
+2021.0,Delhi,Bus,31.0
+2021.0,Goa,2-Wheelers,847.0
+2021.0,Goa,3-Wheelers,14.0
+2021.0,Goa,4-Wheelers,189.0
+2021.0,Goa,Bus,35.0
+2021.0,Gujarat,2-Wheelers,7883.0
+2021.0,Gujarat,3-Wheelers,753.0
+2021.0,Gujarat,4-Wheelers,857.0
+2021.0,Gujarat,Bus,217.0
+2021.0,Haryana,2-Wheelers,3788.0
+2021.0,Haryana,3-Wheelers,4807.0
+2021.0,Haryana,4-Wheelers,60.0
+2021.0,Himachal Pradesh,2-Wheelers,304.0
+2021.0,Himachal Pradesh,3-Wheelers,11.0
+2021.0,Himachal Pradesh,4-Wheelers,12.0
+2021.0,Jammu & Kashmir,2-Wheelers,1130.0
+2021.0,Jammu & Kashmir,3-Wheelers,11.0
+2021.0,Jammu & Kashmir,4-Wheelers,5.0
+2021.0,Jharkhand,2-Wheelers,1672.0
+2021.0,Jharkhand,3-Wheelers,2019.0
+2021.0,Jharkhand,4-Wheelers,48.0
+2021.0,Karnataka,2-Wheelers,29612.0
+2021.0,Karnataka,3-Wheelers,2146.0
+2021.0,Karnataka,4-Wheelers,1487.0
+2021.0,Karnataka,Bus,27.0
+2021.0,Kerala,2-Wheelers,5879.0
+2021.0,Kerala,3-Wheelers,1276.0
+2021.0,Kerala,4-Wheelers,1644.0
+2021.0,Ladakh,2-Wheelers,6.0
+2021.0,Madhya Pradesh,2-Wheelers,5102.0
+2021.0,Madhya Pradesh,3-Wheelers,5133.0
+2021.0,Madhya Pradesh,4-Wheelers,192.0
+2021.0,Maharashtra,2-Wheelers,23674.0
+2021.0,Maharashtra,3-Wheelers,1938.0
+2021.0,Maharashtra,4-Wheelers,3740.0
+2021.0,Maharashtra,Bus,552.0
+2021.0,Manipur,2-Wheelers,20.0
+2021.0,Manipur,3-Wheelers,94.0
+2021.0,Meghalaya,3-Wheelers,2.0
+2021.0,Meghalaya,4-Wheelers,3.0
+2021.0,Nagaland,2-Wheelers,2.0
+2021.0,Odisha,2-Wheelers,4944.0
+2021.0,Odisha,3-Wheelers,623.0
+2021.0,Odisha,4-Wheelers,60.0
+2021.0,Puducherry,2-Wheelers,392.0
+2021.0,Puducherry,3-Wheelers,4.0
+2021.0,Puducherry,4-Wheelers,9.0
+2021.0,Punjab,2-Wheelers,3271.0
+2021.0,Punjab,3-Wheelers,1335.0
+2021.0,Punjab,4-Wheelers,33.0
+2021.0,Rajasthan,2-Wheelers,13960.0
+2021.0,Rajasthan,3-Wheelers,8936.0
+2021.0,Rajasthan,4-Wheelers,554.0
+2021.0,Tamil Nadu,2-Wheelers,23934.0
+2021.0,Tamil Nadu,3-Wheelers,4263.0
+2021.0,Tamil Nadu,4-Wheelers,949.0
+2021.0,Tripura,2-Wheelers,3.0
+2021.0,Tripura,3-Wheelers,2426.0
+2021.0,Tripura,4-Wheelers,5.0
+2021.0,Uttar Pradesh,2-Wheelers,6290.0
+2021.0,Uttar Pradesh,3-Wheelers,60117.0
+2021.0,Uttar Pradesh,4-Wheelers,79.0
+2021.0,Uttar Pradesh,Bus,192.0
+2021.0,Uttarakhand,2-Wheelers,1211.0
+2021.0,Uttarakhand,3-Wheelers,3981.0
+2021.0,Uttarakhand,4-Wheelers,122.0
+2021.0,Uttarakhand,Bus,10.0
+2021.0,West Bengal,2-Wheelers,915.0
+2021.0,West Bengal,3-Wheelers,5158.0
+2021.0,West Bengal,4-Wheelers,334.0
+2021.0,West Bengal,Bus,1.0
+2022.0,Andaman & Nicobar,2-Wheelers,16.0
+2022.0,Andaman & Nicobar,4-Wheelers,7.0
+2022.0,Andhra Pradesh,2-Wheelers,27303.0
+2022.0,Andhra Pradesh,3-Wheelers,608.0
+2022.0,Andhra Pradesh,4-Wheelers,747.0
+2022.0,Andhra Pradesh,Bus,26.0
+2022.0,Arunachal Pradesh,2-Wheelers,1.0
+2022.0,Arunachal Pradesh,4-Wheelers,1.0
+2022.0,Assam,2-Wheelers,1902.0
+2022.0,Assam,3-Wheelers,38729.0
+2022.0,Assam,4-Wheelers,82.0
+2022.0,Bihar,2-Wheelers,9936.0
+2022.0,Bihar,3-Wheelers,45666.0
+2022.0,Bihar,4-Wheelers,135.0
+2022.0,Bihar,Bus,1.0
+2022.0,Chandigarh,2-Wheelers,857.0
+2022.0,Chandigarh,3-Wheelers,1550.0
+2022.0,Chandigarh,4-Wheelers,272.0
+2022.0,Chandigarh,Bus,40.0
+2022.0,Chhattisgarh,2-Wheelers,16396.0
+2022.0,Chhattisgarh,3-Wheelers,5602.0
+2022.0,Chhattisgarh,4-Wheelers,364.0
+2022.0,DNH and DD,2-Wheelers,87.0
+2022.0,DNH and DD,3-Wheelers,20.0
+2022.0,DNH and DD,4-Wheelers,16.0
+2022.0,DNH and DD,Bus,15.0
+2022.0,Delhi,2-Wheelers,34596.0
+2022.0,Delhi,3-Wheelers,21623.0
+2022.0,Delhi,4-Wheelers,5642.0
+2022.0,Delhi,Bus,399.0
+2022.0,Goa,2-Wheelers,4992.0
+2022.0,Goa,3-Wheelers,38.0
+2022.0,Goa,4-Wheelers,624.0
+2022.0,Goa,Bus,17.0
+2022.0,Gujarat,2-Wheelers,64583.0
+2022.0,Gujarat,3-Wheelers,1366.0
+2022.0,Gujarat,4-Wheelers,2805.0
+2022.0,Gujarat,Bus,183.0
+2022.0,Haryana,2-Wheelers,11698.0
+2022.0,Haryana,3-Wheelers,13321.0
+2022.0,Haryana,4-Wheelers,831.0
+2022.0,Himachal Pradesh,2-Wheelers,945.0
+2022.0,Himachal Pradesh,3-Wheelers,18.0
+2022.0,Himachal Pradesh,4-Wheelers,43.0
+2022.0,Jammu & Kashmir,2-Wheelers,2132.0
+2022.0,Jammu & Kashmir,3-Wheelers,2508.0
+2022.0,Jammu & Kashmir,4-Wheelers,48.0
+2022.0,Jammu & Kashmir,Bus,2.0
+2022.0,Jharkhand,2-Wheelers,6730.0
+2022.0,Jharkhand,3-Wheelers,6794.0
+2022.0,Jharkhand,4-Wheelers,157.0
+2022.0,Karnataka,2-Wheelers,86916.0
+2022.0,Karnataka,3-Wheelers,4305.0
+2022.0,Karnataka,4-Wheelers,4331.0
+2022.0,Karnataka,Bus,364.0
+2022.0,Kerala,2-Wheelers,33437.0
+2022.0,Kerala,3-Wheelers,2367.0
+2022.0,Kerala,4-Wheelers,3821.0
+2022.0,Kerala,Bus,40.0
+2022.0,Ladakh,2-Wheelers,20.0
+2022.0,Ladakh,4-Wheelers,10.0
+2022.0,Ladakh,Bus,10.0
+2022.0,Madhya Pradesh,2-Wheelers,22418.0
+2022.0,Madhya Pradesh,3-Wheelers,13825.0
+2022.0,Madhya Pradesh,4-Wheelers,534.0
+2022.0,Madhya Pradesh,Bus,20.0
+2022.0,Maharashtra,2-Wheelers,117557.0
+2022.0,Maharashtra,3-Wheelers,6427.0
+2022.0,Maharashtra,4-Wheelers,11692.0
+2022.0,Maharashtra,Bus,336.0
+2022.0,Manipur,2-Wheelers,125.0
+2022.0,Manipur,3-Wheelers,215.0
+2022.0,Manipur,4-Wheelers,1.0
+2022.0,Meghalaya,2-Wheelers,22.0
+2022.0,Meghalaya,3-Wheelers,9.0
+2022.0,Meghalaya,4-Wheelers,11.0
+2022.0,Mizoram,2-Wheelers,36.0
+2022.0,Nagaland,2-Wheelers,3.0
+2022.0,Odisha,2-Wheelers,25721.0
+2022.0,Odisha,3-Wheelers,2253.0
+2022.0,Odisha,4-Wheelers,438.0
+2022.0,Odisha,Bus,30.0
+2022.0,Puducherry,2-Wheelers,1410.0
+2022.0,Puducherry,3-Wheelers,25.0
+2022.0,Puducherry,4-Wheelers,44.0
+2022.0,Punjab,2-Wheelers,7610.0
+2022.0,Punjab,3-Wheelers,6383.0
+2022.0,Punjab,4-Wheelers,42.0
+2022.0,Rajasthan,2-Wheelers,54132.0
+2022.0,Rajasthan,3-Wheelers,22633.0
+2022.0,Rajasthan,4-Wheelers,1468.0
+2022.0,Rajasthan,Bus,5.0
+2022.0,Tamil Nadu,2-Wheelers,61626.0
+2022.0,Tamil Nadu,3-Wheelers,2691.0
+2022.0,Tamil Nadu,4-Wheelers,2456.0
+2022.0,Tripura,2-Wheelers,196.0
+2022.0,Tripura,3-Wheelers,3975.0
+2022.0,Uttar Pradesh,2-Wheelers,23581.0
+2022.0,Uttar Pradesh,3-Wheelers,138569.0
+2022.0,Uttar Pradesh,4-Wheelers,210.0
+2022.0,Uttar Pradesh,Bus,465.0
+2022.0,Uttarakhand,2-Wheelers,5696.0
+2022.0,Uttarakhand,3-Wheelers,9456.0
+2022.0,Uttarakhand,4-Wheelers,385.0
+2022.0,Uttarakhand,Bus,24.0
+2022.0,West Bengal,2-Wheelers,8410.0
+2022.0,West Bengal,3-Wheelers,1766.0
+2022.0,West Bengal,4-Wheelers,953.0
+2022.0,West Bengal,Bus,11.0
+2023.0,Andaman & Nicobar,2-Wheelers,12.0
+2023.0,Andaman & Nicobar,4-Wheelers,14.0
+2023.0,Andhra Pradesh,2-Wheelers,28434.0
+2023.0,Andhra Pradesh,3-Wheelers,1062.0
+2023.0,Andhra Pradesh,4-Wheelers,1623.0
+2023.0,Andhra Pradesh,Bus,90.0
+2023.0,Arunachal Pradesh,2-Wheelers,3.0
+2023.0,Arunachal Pradesh,4-Wheelers,18.0
+2023.0,Assam,2-Wheelers,2455.0
+2023.0,Assam,3-Wheelers,57900.0
+2023.0,Assam,4-Wheelers,269.0
+2023.0,Assam,Bus,158.0
+2023.0,Bihar,2-Wheelers,12393.0
+2023.0,Bihar,3-Wheelers,75191.0
+2023.0,Bihar,4-Wheelers,587.0
+2023.0,Chandigarh,2-Wheelers,2148.0
+2023.0,Chandigarh,3-Wheelers,3202.0
+2023.0,Chandigarh,4-Wheelers,956.0
+2023.0,Chhattisgarh,2-Wheelers,25093.0
+2023.0,Chhattisgarh,3-Wheelers,11351.0
+2023.0,Chhattisgarh,4-Wheelers,1171.0
+2023.0,DNH and DD,2-Wheelers,99.0
+2023.0,DNH and DD,3-Wheelers,17.0
+2023.0,DNH and DD,4-Wheelers,43.0
+2023.0,Delhi,2-Wheelers,37522.0
+2023.0,Delhi,3-Wheelers,26344.0
+2023.0,Delhi,4-Wheelers,8177.0
+2023.0,Delhi,Bus,1121.0
+2023.0,Goa,2-Wheelers,8328.0
+2023.0,Goa,3-Wheelers,45.0
+2023.0,Goa,4-Wheelers,962.0
+2023.0,Goa,Bus,45.0
+2023.0,Gujarat,2-Wheelers,78499.0
+2023.0,Gujarat,3-Wheelers,3041.0
+2023.0,Gujarat,4-Wheelers,6573.0
+2023.0,Gujarat,Bus,106.0
+2023.0,Haryana,2-Wheelers,7432.0
+2023.0,Haryana,3-Wheelers,20321.0
+2023.0,Haryana,4-Wheelers,2656.0
+2023.0,Himachal Pradesh,2-Wheelers,887.0
+2023.0,Himachal Pradesh,3-Wheelers,39.0
+2023.0,Himachal Pradesh,4-Wheelers,152.0
+2023.0,Himachal Pradesh,Bus,35.0
+2023.0,Jammu & Kashmir,2-Wheelers,1828.0
+2023.0,Jammu & Kashmir,3-Wheelers,7599.0
+2023.0,Jammu & Kashmir,4-Wheelers,143.0
+2023.0,Jammu & Kashmir,Bus,150.0
+2023.0,Jharkhand,2-Wheelers,7400.0
+2023.0,Jharkhand,3-Wheelers,13225.0
+2023.0,Jharkhand,4-Wheelers,452.0
+2023.0,Jharkhand,Bus,2.0
+2023.0,Karnataka,2-Wheelers,133640.0
+2023.0,Karnataka,3-Wheelers,5437.0
+2023.0,Karnataka,4-Wheelers,11658.0
+2023.0,Karnataka,Bus,280.0
+2023.0,Kerala,2-Wheelers,61528.0
+2023.0,Kerala,3-Wheelers,4070.0
+2023.0,Kerala,4-Wheelers,8988.0
+2023.0,Kerala,Bus,70.0
+2023.0,Ladakh,2-Wheelers,18.0
+2023.0,Ladakh,3-Wheelers,1.0
+2023.0,Ladakh,Bus,9.0
+2023.0,Madhya Pradesh,2-Wheelers,36226.0
+2023.0,Madhya Pradesh,3-Wheelers,29292.0
+2023.0,Madhya Pradesh,4-Wheelers,1460.0
+2023.0,Madhya Pradesh,Bus,15.0
+2023.0,Maharashtra,2-Wheelers,167773.0
+2023.0,Maharashtra,3-Wheelers,11523.0
+2023.0,Maharashtra,4-Wheelers,13750.0
+2023.0,Maharashtra,Bus,451.0
+2023.0,Manipur,2-Wheelers,89.0
+2023.0,Manipur,3-Wheelers,280.0
+2023.0,Manipur,4-Wheelers,30.0
+2023.0,Meghalaya,2-Wheelers,72.0
+2023.0,Meghalaya,3-Wheelers,19.0
+2023.0,Meghalaya,4-Wheelers,20.0
+2023.0,Mizoram,2-Wheelers,166.0
+2023.0,Nagaland,2-Wheelers,3.0
+2023.0,Nagaland,4-Wheelers,3.0
+2023.0,Odisha,2-Wheelers,38351.0
+2023.0,Odisha,3-Wheelers,4767.0
+2023.0,Odisha,4-Wheelers,1337.0
+2023.0,Odisha,Bus,21.0
+2023.0,Puducherry,2-Wheelers,2451.0
+2023.0,Puducherry,3-Wheelers,92.0
+2023.0,Puducherry,4-Wheelers,90.0
+2023.0,Punjab,2-Wheelers,8753.0
+2023.0,Punjab,3-Wheelers,16114.0
+2023.0,Punjab,4-Wheelers,780.0
+2023.0,Rajasthan,2-Wheelers,59470.0
+2023.0,Rajasthan,3-Wheelers,29732.0
+2023.0,Rajasthan,4-Wheelers,4490.0
+2023.0,Rajasthan,Bus,6.0
+2023.0,Tamil Nadu,2-Wheelers,78422.0
+2023.0,Tamil Nadu,3-Wheelers,5375.0
+2023.0,Tamil Nadu,4-Wheelers,6019.0
+2023.0,Tamil Nadu,Bus,43.0
+2023.0,Tripura,2-Wheelers,256.0
+2023.0,Tripura,3-Wheelers,6025.0
+2023.0,Tripura,4-Wheelers,30.0
+2023.0,Uttar Pradesh,2-Wheelers,39968.0
+2023.0,Uttar Pradesh,3-Wheelers,232595.0
+2023.0,Uttar Pradesh,4-Wheelers,4580.0
+2023.0,Uttar Pradesh,Bus,50.0
+2023.0,Uttarakhand,2-Wheelers,5688.0
+2023.0,Uttarakhand,3-Wheelers,10617.0
+2023.0,Uttarakhand,4-Wheelers,488.0
+2023.0,West Bengal,2-Wheelers,11429.0
+2023.0,West Bengal,3-Wheelers,7272.0
+2023.0,West Bengal,4-Wheelers,2602.0
+2023.0,West Bengal,Bus,14.0
+2024.0,Andaman & Nicobar,2-Wheelers,2.0
+2024.0,Andhra Pradesh,2-Wheelers,2134.0
+2024.0,Andhra Pradesh,3-Wheelers,96.0
+2024.0,Andhra Pradesh,4-Wheelers,123.0
+2024.0,Arunachal Pradesh,3-Wheelers,2.0
+2024.0,Arunachal Pradesh,4-Wheelers,5.0
+2024.0,Assam,2-Wheelers,253.0
+2024.0,Assam,3-Wheelers,3965.0
+2024.0,Assam,4-Wheelers,21.0
+2024.0,Assam,Bus,20.0
+2024.0,Bihar,2-Wheelers,1288.0
+2024.0,Bihar,3-Wheelers,7024.0
+2024.0,Bihar,4-Wheelers,58.0
+2024.0,Chandigarh,2-Wheelers,118.0
+2024.0,Chandigarh,3-Wheelers,321.0
+2024.0,Chandigarh,4-Wheelers,101.0
+2024.0,Chhattisgarh,2-Wheelers,2367.0
+2024.0,Chhattisgarh,3-Wheelers,1117.0
+2024.0,Chhattisgarh,4-Wheelers,91.0
+2024.0,DNH and DD,2-Wheelers,31.0
+2024.0,DNH and DD,3-Wheelers,1.0
+2024.0,DNH and DD,4-Wheelers,3.0
+2024.0,Delhi,2-Wheelers,3073.0
+2024.0,Delhi,3-Wheelers,2434.0
+2024.0,Delhi,4-Wheelers,1345.0
+2024.0,Delhi,Bus,178.0
+2024.0,Goa,2-Wheelers,832.0
+2024.0,Goa,4-Wheelers,86.0
+2024.0,Goa,Bus,10.0
+2024.0,Gujarat,2-Wheelers,5424.0
+2024.0,Gujarat,3-Wheelers,296.0
+2024.0,Gujarat,4-Wheelers,494.0
+2024.0,Gujarat,Bus,59.0
+2024.0,Haryana,2-Wheelers,1259.0
+2024.0,Haryana,3-Wheelers,2034.0
+2024.0,Haryana,4-Wheelers,282.0
+2024.0,Haryana,Bus,10.0
+2024.0,Himachal Pradesh,2-Wheelers,79.0
+2024.0,Himachal Pradesh,3-Wheelers,7.0
+2024.0,Himachal Pradesh,4-Wheelers,13.0
+2024.0,Jammu & Kashmir,2-Wheelers,219.0
+2024.0,Jammu & Kashmir,3-Wheelers,805.0
+2024.0,Jammu & Kashmir,4-Wheelers,10.0
+2024.0,Jharkhand,2-Wheelers,551.0
+2024.0,Jharkhand,3-Wheelers,1110.0
+2024.0,Jharkhand,4-Wheelers,29.0
+2024.0,Karnataka,2-Wheelers,12415.0
+2024.0,Karnataka,3-Wheelers,577.0
+2024.0,Karnataka,4-Wheelers,1080.0
+2024.0,Karnataka,Bus,92.0
+2024.0,Kerala,2-Wheelers,6457.0
+2024.0,Kerala,3-Wheelers,542.0
+2024.0,Kerala,4-Wheelers,734.0
+2024.0,Kerala,Bus,22.0
+2024.0,Ladakh,2-Wheelers,14.0
+2024.0,Madhya Pradesh,2-Wheelers,3684.0
+2024.0,Madhya Pradesh,3-Wheelers,2870.0
+2024.0,Madhya Pradesh,4-Wheelers,172.0
+2024.0,Madhya Pradesh,Bus,1.0
+2024.0,Maharashtra,2-Wheelers,16367.0
+2024.0,Maharashtra,3-Wheelers,892.0
+2024.0,Maharashtra,4-Wheelers,1289.0
+2024.0,Maharashtra,Bus,94.0
+2024.0,Manipur,2-Wheelers,7.0
+2024.0,Manipur,3-Wheelers,15.0
+2024.0,Manipur,4-Wheelers,7.0
+2024.0,Meghalaya,2-Wheelers,26.0
+2024.0,Meghalaya,3-Wheelers,1.0
+2024.0,Meghalaya,4-Wheelers,1.0
+2024.0,Mizoram,2-Wheelers,28.0
+2024.0,Mizoram,4-Wheelers,1.0
+2024.0,Odisha,2-Wheelers,3883.0
+2024.0,Odisha,3-Wheelers,396.0
+2024.0,Odisha,4-Wheelers,150.0
+2024.0,Puducherry,2-Wheelers,310.0
+2024.0,Puducherry,3-Wheelers,11.0
+2024.0,Puducherry,4-Wheelers,10.0
+2024.0,Punjab,2-Wheelers,821.0
+2024.0,Punjab,3-Wheelers,1529.0
+2024.0,Punjab,4-Wheelers,105.0
+2024.0,Punjab,Bus,1.0
+2024.0,Rajasthan,2-Wheelers,4432.0
+2024.0,Rajasthan,3-Wheelers,2484.0
+2024.0,Rajasthan,4-Wheelers,498.0
+2024.0,Rajasthan,Bus,1.0
+2024.0,Tamil Nadu,2-Wheelers,7580.0
+2024.0,Tamil Nadu,3-Wheelers,406.0
+2024.0,Tamil Nadu,4-Wheelers,626.0
+2024.0,Tamil Nadu,Bus,17.0
+2024.0,Tripura,2-Wheelers,3.0
+2024.0,Tripura,3-Wheelers,502.0
+2024.0,Tripura,4-Wheelers,2.0
+2024.0,Uttar Pradesh,2-Wheelers,5668.0
+2024.0,Uttar Pradesh,3-Wheelers,21758.0
+2024.0,Uttar Pradesh,4-Wheelers,399.0
+2024.0,Uttarakhand,2-Wheelers,382.0
+2024.0,Uttarakhand,3-Wheelers,803.0
+2024.0,Uttarakhand,4-Wheelers,49.0
+2024.0,West Bengal,2-Wheelers,1636.0
+2024.0,West Bengal,3-Wheelers,924.0
+2024.0,West Bengal,4-Wheelers,184.0
+2024.0,West Bengal,Bus,1.0
